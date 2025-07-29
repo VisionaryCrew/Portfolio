@@ -1,0 +1,281 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light mode - sophisticated tones */
+  --background: hsl(220, 10%, 98%);
+  --foreground: hsl(240, 10%, 4%);
+  --muted: hsl(220, 14%, 96%);
+  --muted-foreground: hsl(220, 8%, 46%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(240, 10%, 4%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(240, 10%, 4%);
+  --border: hsl(220, 13%, 91%);
+  --input: hsl(220, 13%, 91%);
+  --primary: hsl(38, 92%, 50%);
+  --primary-foreground: hsl(48, 96%, 4%);
+  --secondary: hsl(220, 14%, 96%);
+  --secondary-foreground: hsl(220, 9%, 9%);
+  --accent: hsl(220, 14%, 96%);
+  --accent-foreground: hsl(220, 9%, 9%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(60, 9%, 98%);
+  --ring: hsl(38, 92%, 50%);
+  --radius: 0.5rem;
+  
+  /* Custom lone wolf colors - light mode */
+  --lone-primary: hsl(38, 92%, 50%);
+  --lone-primary-dark: hsl(38, 92%, 40%);
+  --lone-amber: hsl(45, 93%, 47%);
+  --lone-warm-gold: hsl(35, 91%, 40%);
+  --lone-deep-charcoal: hsl(215, 25%, 15%);
+  --lone-midnight: hsl(225, 50%, 15%);
+  --lone-sophisticated: hsl(220, 14%, 97%);
+  --lone-muted: hsl(220, 13%, 94%);
+}
+
+.dark {
+  /* Dark mode - lone wolf aesthetic */
+  --background: hsl(240, 10%, 4%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 4%, 16%);
+  --muted-foreground: hsl(240, 5%, 65%);
+  --popover: hsl(240, 10%, 4%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 4%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 4%, 16%);
+  --input: hsl(240, 4%, 16%);
+  --primary: hsl(38, 92%, 50%);
+  --primary-foreground: hsl(48, 96%, 4%);
+  --secondary: hsl(240, 4%, 16%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 4%, 16%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 63%, 31%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(38, 92%, 50%);
+  
+  /* Custom lone wolf colors - dark mode */
+  --lone-primary: hsl(38, 92%, 50%);
+  --lone-primary-dark: hsl(38, 92%, 40%);
+  --lone-amber: hsl(45, 93%, 47%);
+  --lone-warm-gold: hsl(35, 91%, 40%);
+  --lone-deep-charcoal: hsl(240, 10%, 4%);
+  --lone-midnight: hsl(225, 39%, 18%);
+  --lone-sophisticated: hsl(0, 0%, 98%);
+  --lone-muted: hsl(240, 5%, 65%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply antialiased bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Lone wolf gradient backgrounds */
+  .lone-bg-gradient {
+    background: linear-gradient(135deg, 
+      hsl(225, 39%, 18%) 0%, 
+      hsl(240, 10%, 4%) 50%, 
+      hsl(38, 92%, 8%) 100%
+    );
+  }
+  
+  .lone-bg-gradient-light {
+    background: linear-gradient(135deg, 
+      hsl(220, 14%, 97%) 0%, 
+      hsl(220, 13%, 94%) 50%, 
+      hsl(38, 92%, 95%) 100%
+    );
+  }
+
+  /* Atmospheric card styling */
+  .lone-card {
+    @apply backdrop-blur-sm border border-white/10 dark:border-white/10;
+    background: rgba(255, 255, 255, 0.05);
+  }
+  
+  .lone-card-light {
+    @apply backdrop-blur-sm border border-black/10;
+    background: rgba(0, 0, 0, 0.03);
+  }
+
+  /* Commanding button styles */
+  .lone-button {
+    @apply text-white font-semibold transform hover:scale-105 transition-all duration-300;
+    @apply shadow-lg hover:shadow-xl;
+    background: linear-gradient(to right, hsl(38, 92%, 50%), hsl(35, 91%, 40%));
+  }
+  
+  .lone-button:hover {
+    background: linear-gradient(to right, hsl(38, 92%, 40%), hsl(35, 91%, 40%));
+  }
+
+  /* Atmospheric glow effects */
+  .lone-glow {
+    box-shadow: 0 0 20px hsl(38, 92%, 50%, 0.3);
+    animation: lone-pulse 2s ease-in-out infinite alternate;
+  }
+
+  .lone-skill-bar {
+    background: linear-gradient(90deg, hsl(38, 92%, 50%), hsl(45, 93%, 47%));
+    box-shadow: 0 0 10px hsl(38, 92%, 50%, 0.4);
+  }
+
+  /* Navigation styling */
+  .lone-nav {
+    @apply backdrop-blur-md border-b border-white/10;
+    background: rgba(0, 0, 0, 0.1);
+  }
+
+  .lone-nav-light {
+    @apply backdrop-blur-md border-b border-black/10;
+    background: rgba(255, 255, 255, 0.8);
+  }
+}
+
+@layer utilities {
+  /* Custom animations */
+  @keyframes lone-float {
+    0%, 100% { 
+      transform: translateY(0px) rotate(0deg); 
+    }
+    50% { 
+      transform: translateY(-10px) rotate(180deg); 
+    }
+  }
+
+  @keyframes lone-pulse {
+    0% { 
+      box-shadow: 0 0 20px hsl(38, 92%, 50%, 0.3);
+    }
+    100% { 
+      box-shadow: 0 0 30px hsl(38, 92%, 50%, 0.6);
+    }
+  }
+
+  @keyframes lone-fadeInUp {
+    0% { 
+      opacity: 0; 
+      transform: translateY(30px); 
+    }
+    100% { 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+  }
+
+  @keyframes lone-slideInLeft {
+    0% { 
+      opacity: 0; 
+      transform: translateX(-30px); 
+    }
+    100% { 
+      opacity: 1; 
+      transform: translateX(0); 
+    }
+  }
+
+  @keyframes lone-slideInRight {
+    0% { 
+      opacity: 0; 
+      transform: translateX(30px); 
+    }
+    100% { 
+      opacity: 1; 
+      transform: translateX(0); 
+    }
+  }
+
+  /* Animation utility classes */
+  .animate-lone-float {
+    animation: lone-float 6s ease-in-out infinite;
+  }
+
+  .animate-lone-pulse {
+    animation: lone-pulse 2s ease-in-out infinite alternate;
+  }
+
+  .animate-lone-fadeInUp {
+    animation: lone-fadeInUp 0.8s ease-out forwards;
+  }
+
+  .animate-lone-slideInLeft {
+    animation: lone-slideInLeft 0.8s ease-out forwards;
+  }
+
+  .animate-lone-slideInRight {
+    animation: lone-slideInRight 0.8s ease-out forwards;
+  }
+
+  /* Spacing utilities for commanding presence */
+  .lone-section-padding {
+    @apply py-20 px-6;
+  }
+
+  .lone-container {
+    @apply container mx-auto max-w-7xl;
+  }
+
+  /* Typography for natural leadership */
+  .lone-heading {
+    @apply text-4xl md:text-5xl font-bold;
+    background: linear-gradient(135deg, hsl(38, 92%, 50%), hsl(45, 93%, 47%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .lone-subheading {
+    @apply text-xl md:text-2xl font-light opacity-80;
+  }
+
+  /* Particle effect positioning */
+  .lone-particle {
+    @apply absolute rounded-full opacity-30;
+    background: radial-gradient(circle, hsl(38, 92%, 50%), transparent);
+  }
+}
+
+/* Custom scrollbar for sophistication */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(240, 4%, 16%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, hsl(38, 92%, 50%), hsl(45, 93%, 47%));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, hsl(38, 92%, 40%), hsl(35, 91%, 40%));
+}
+
+/* Selection styling for brand consistency */
+::selection {
+  background: hsl(38, 92%, 50%, 0.3);
+  color: hsl(0, 0%, 98%);
+}
+
+/* Focus styles for accessibility and branding */
+:focus-visible {
+  outline: 2px solid hsl(38, 92%, 50%);
+  outline-offset: 2px;
+}
