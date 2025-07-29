@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a full-stack TypeScript application featuring a personal portfolio website for Alex Chen. The application uses a modern tech stack with React frontend, Express backend, and PostgreSQL database with Drizzle ORM. The design emphasizes a "lone wolf" aesthetic with a focus on creative expression, technical skills showcase, and contact functionality.
+This is a full-stack TypeScript application featuring a commanding personal portfolio website for Alex Chen with sophisticated lone wolf aesthetics and natural leader presence. The application uses a modern tech stack with React frontend, Express backend, and PostgreSQL database with Drizzle ORM. The design emphasizes atmospheric effects, golden accent colors, and commanding typography that conveys both technical expertise and creative depth.
 
 ## User Preferences
 
