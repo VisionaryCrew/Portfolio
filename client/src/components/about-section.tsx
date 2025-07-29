@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import TejuPic from "client/src/assests/teju.png";
+import TejuPic from "@assets/teju.png";
 
 
 export default function AboutSection() {
