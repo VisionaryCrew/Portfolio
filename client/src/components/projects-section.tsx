@@ -9,7 +9,7 @@ interface Project {
   description: string;
   image: string;
   technologies: { name: string; icon: string; color: string }[];
-  liveUrl: string;
+  Doc : string;
   githubUrl: string;
 }
 
@@ -19,78 +19,55 @@ export default function ProjectsSection() {
 
   const projects: Project[] = [
     {
-      title: "Analytics Dashboard",
-      description: "A comprehensive real-time analytics platform with interactive charts, custom filters, and AI-powered insights.",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      title: "AeroToroid — Donut-Shaped Drone",
+      description: "A futuristic aerodynamic drone design blending stability, style, and silent flight — an experimental leap toward next-gen flight physics.",
+      image: "/public/assets/Aerotoroid.png",
       technologies: [
-        { name: "React", icon: "⚛️", color: "text-cyan-400" },
-        { name: "Node.js", icon: "🟢", color: "text-green-400" },
-        { name: "MongoDB", icon: "🍃", color: "text-green-500" },
+        { name: "Fusion 360", icon: "🛠️", color: "text-gray-500" },
+        { name: "Control Systems", icon: "🎛️", color: "text-orange-500" },
+        { name: "Embedded Logic", icon: "🧠", color: "text-green-500" },
       ],
-      liveUrl: "#",
+      Doc : "/public/assets/Drone-Hard.pdf", // Replace later
+      githubUrl:"#"
+    },
+    {
+      title: "MTPC — Educational Reform Model",
+      description: "A strategic education framework: Mentor, Transform, Practice, Credit. Built to spark thinking, action, and impact in broken learning systems.",
+      image: "/public/assets/MPTC.png",
+      technologies: [
+        { name: "Strategic Design", icon: "🎯", color: "text-red-500" },
+        { name: "Systems Thinking", icon: "🧠", color: "text-blue-500" },
+        { name: "Content Curation", icon: "📚", color: "text-yellow-500" },
+      ],
+      Doc: "/public/assets/MTPC.pdf",
       githubUrl: "#",
     },
     {
-      title: "E-commerce Platform",
-      description: "A full-featured e-commerce solution with payment integration, inventory management, and user authentication.",
-      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      title: "LUMINA — DNA-Inspired Light Computing",
+      description: "A conceptual model exploring biophotonics and DNA-inspired architectures for light-based computation — thinking beyond silicon.",
+      image: "/public/assets/LUMINA.png",
       technologies: [
-        { name: "Next.js", icon: "▲", color: "text-white" },
-        { name: "Stripe", icon: "💳", color: "text-purple-400" },
-        { name: "Firebase", icon: "🔥", color: "text-orange-400" },
+        { name: "Biophotonics", icon: "💡", color: "text-pink-500" },
+        { name: "DNA Logic", icon: "🧬", color: "text-purple-500" },
+        { name: "Poetic Algorithms", icon: "🪶", color: "text-indigo-500" },
       ],
-      liveUrl: "#",
+      Doc : "/public/assets/LUMINA.pdf",
       githubUrl: "#",
     },
     {
-      title: "Social Media App",
-      description: "A modern social networking app with real-time messaging, story features, and advanced privacy controls.",
-      image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: [
-        { name: "React Native", icon: "📱", color: "text-blue-400" },
-        { name: "Socket.io", icon: "⚡", color: "text-yellow-400" },
-        { name: "AWS", icon: "☁️", color: "text-orange-400" },
-      ],
-      liveUrl: "#",
-      githubUrl: "#",
-    },
-    {
-      title: "AI Assistant Platform",
-      description: "An intelligent assistant with natural language processing, task automation, and machine learning capabilities.",
-      image: "https://images.unsplash.com/photo-1555255707-c07966088b7b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      title: "BuddyCode — Logic-First AI Interpreter",
+      description: "An AI tool that interprets code via logic, not assumptions — built to sharpen human creativity, not replace it. Where logic meets philosophy.",
+      image: "/public/assets/BuddyCode.png",
       technologies: [
         { name: "Python", icon: "🐍", color: "text-yellow-400" },
-        { name: "TensorFlow", icon: "🧠", color: "text-orange-400" },
-        { name: "OpenAI", icon: "🤖", color: "text-green-400" },
+        { name: "Custom Logic Engine", icon: "⚙️", color: "text-gray-600" },
+        { name: "First Principles", icon: "🪞", color: "text-slate-500" },
       ],
-      liveUrl: "#",
+      Doc: "#",
       githubUrl: "#",
-    },
-    {
-      title: "Blockchain Platform",
-      description: "A decentralized platform for smart contracts, token creation, and blockchain-based transactions.",
-      image: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: [
-        { name: "Solidity", icon: "💎", color: "text-purple-400" },
-        { name: "Web3.js", icon: "🌐", color: "text-blue-400" },
-        { name: "IPFS", icon: "🔗", color: "text-green-400" },
-      ],
-      liveUrl: "#",
-      githubUrl: "#",
-    },
-    {
-      title: "DevOps Platform",
-      description: "A comprehensive DevOps solution with CI/CD pipelines, monitoring, and automated deployment capabilities.",
-      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: [
-        { name: "Docker", icon: "🐳", color: "text-blue-400" },
-        { name: "Kubernetes", icon: "☸️", color: "text-blue-500" },
-        { name: "Jenkins", icon: "🔧", color: "text-red-400" },
-      ],
-      liveUrl: "#",
-      githubUrl: "#",
-    },
+    }
   ];
+
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -168,9 +145,9 @@ export default function ProjectsSection() {
                     className="lone-button flex items-center space-x-2"
                     asChild
                   >
-                    <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                    <a href={project.Doc} target="_blank" rel="noopener noreferrer">
                       <ExternalLink className="h-4 w-4" />
-                      <span>Live Demo</span>
+                      <span>Read Doc</span>
                     </a>
                   </Button>
                   <Button

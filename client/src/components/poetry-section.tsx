@@ -16,39 +16,6 @@ export default function PoetrySection() {
 
   const poems: Poem[] = [
     {
-      title: "Digital Dreams",
-      subtitle: "Modern Tech Reflection",
-      gradient: "from-amber-50/10 to-orange-50/10 dark:from-amber-900/10 dark:to-orange-900/10",
-      borderColor: "border-amber-200/20 dark:border-amber-700/20",
-      subtitleColor: "text-amber-600 dark:text-amber-300",
-      verses: [
-        "In the glow of midnight screens,\nWhere silicon thoughts convene,\nI find myself between the lines\nOf code that dreams and code that shines.",
-        "Each function call, a whispered prayer,\nEach loop, a dance beyond compare,\nIn this electric symphony\nLives my digital identity.",
-      ],
-    },
-    {
-      title: "Code & Soul",
-      subtitle: "Art Meets Logic",
-      gradient: "from-blue-50/10 to-purple-50/10 dark:from-blue-900/10 dark:to-purple-900/10",
-      borderColor: "border-blue-200/20 dark:border-blue-700/20",
-      subtitleColor: "text-blue-600 dark:text-blue-300",
-      verses: [
-        "Between the brackets and the braces,\nIn algorithms' sacred spaces,\nLives a poet's beating heart\nMaking logic into art.",
-        "Variables hold more than data,\nObjects carry dreams that matter,\nIn each commit, a story told\nOf futures bright and pasts made bold.",
-      ],
-    },
-    {
-      title: "Midnight Musings",
-      subtitle: "Late Night Contemplations",
-      gradient: "from-purple-50/10 to-pink-50/10 dark:from-purple-900/10 dark:to-pink-900/10",
-      borderColor: "border-purple-200/20 dark:border-purple-700/20",
-      subtitleColor: "text-purple-600 dark:text-purple-300",
-      verses: [
-        "When the world sleeps and screens glow bright,\nI code through the endless night,\nFinding truths in terminal windows\nWhere only passion truly knows.",
-        "The cursor blinks like a heartbeat,\nMarking time both bitter and sweet,\nIn solitude I find my voice\nIn every calculated choice.",
-      ],
-    },
-    {
       title: "The Lone Wolf's Code",
       subtitle: "Leadership & Solitude",
       gradient: "from-green-50/10 to-emerald-50/10 dark:from-green-900/10 dark:to-emerald-900/10",
@@ -59,7 +26,53 @@ export default function PoetrySection() {
         "Leadership isn't always loud,\nSometimes it's coding proud\nIn solitary moments when\nVision transcends the now and then.",
       ],
     },
+    {
+      title: "Fire Hidden",
+      subtitle: "Resilience in Stillness",
+      gradient: "from-amber-50/10 to-orange-50/10 dark:from-amber-900/10 dark:to-orange-900/10",
+      borderColor: "border-amber-200/20 dark:border-amber-700/20",
+      subtitleColor: "text-amber-600 dark:text-amber-300",
+      verses: [
+        "Like a lamp with no light to shine,\nI sit here, waiting for something to start.\nA clock with no hands, lost in time,\nStaring at the ceiling, a heavy heart.",
+        "The fire’s not gone, it’s hiding somewhere,\nI’ve searched and searched, but it’s hard to find.\nI’m closer now, I can feel it in the air,\nA little more effort, and it will ignite my mind.",
+      ],
+    },
+    {
+      title: "Cycles and Pages",
+      subtitle: "Breaking Loops, Finding Vision",
+      gradient: "from-purple-50/10 to-indigo-50/10 dark:from-purple-900/10 dark:to-indigo-900/10",
+      borderColor: "border-purple-200/20 dark:border-purple-700/20",
+      subtitleColor: "text-purple-600 dark:text-purple-300",
+      verses: [
+        "I sit, watching the minutes slip like sand\nthrough my fingers,\nwondering how it all disappeared—\nwhat did I do? Where did it go?",
+        "But outside, the sky unfolds like an open page—\nmaybe even I, lost in cycles, can find a way.\nFragments of a world I thought was gone,\nrising, piece by piece, into something whole.",
+      ],
+    },
+    {
+      title: "No One’s Coming",
+      subtitle: "Reality Check",
+      gradient: "from-red-50/10 to-gray-50/10 dark:from-red-900/10 dark:to-gray-900/10",
+      borderColor: "border-red-200/20 dark:border-gray-700/20",
+      subtitleColor: "text-red-600 dark:text-gray-300",
+      verses: [
+        "No one’s coming to fix your ass,\nGet up now, or watch your future pass.\nThe world doesn’t care if you’re stuck in your head,\nMove now, or be left for dead.",
+        "The bed’s not your friend, it’s a tomb in disguise,\nA place that lulls, while your future dies.\nRest is for those who battle and fight,\nRegret will crush you, day and night.",
+      ],
+    },
+    {
+      title: "Calculus of Love",
+      subtitle: "Tech x Emotion",
+      gradient: "from-cyan-50/10 to-pink-50/10 dark:from-cyan-900/10 dark:to-pink-900/10",
+      borderColor: "border-cyan-200/20 dark:border-cyan-700/20",
+      subtitleColor: "text-cyan-600 dark:text-pink-300",
+      verses: [
+        "In the curve of your smile, I find my domain,\nA function so pure, it’s beyond any plane.",
+        "In your embrace, I integrate time,\nA series of moments, both infinite and prime.",
+        "You’re my derivative, my change in the frame,\nIn the calculus of life, I’ll never be the same.",
+      ],
+    },
   ];
+
 
   useEffect(() => {
     const observer = new IntersectionObserver(

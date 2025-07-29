@@ -54,13 +54,13 @@ export default function ContactSection() {
     {
       icon: <Mail className="h-5 w-5" />,
       label: "Email",
-      value: "alex.chen.dev@gmail.com",
+      value: "ganateju1@gmail.com",
       gradient: "from-lone-primary/20 to-orange-500/20",
     },
     {
       icon: <MapPin className="h-5 w-5" />,
       label: "Location",
-      value: "San Francisco, CA",
+      value: "Hyderabad,India",
       gradient: "from-blue-400/20 to-cyan-400/20",
     },
     {
@@ -72,10 +72,9 @@ export default function ContactSection() {
   ];
 
   const socialLinks = [
-    { icon: <Github className="h-5 w-5" />, url: "https://github.com", label: "GitHub" },
+    { icon: <Github className="h-5 w-5" />, url: "https://github.com/VisionaryCrew", label: "GitHub" },
     { icon: <Linkedin className="h-5 w-5" />, url: "https://linkedin.com", label: "LinkedIn" },
-    { icon: <Twitter className="h-5 w-5" />, url: "https://twitter.com", label: "Twitter" },
-    { icon: <Instagram className="h-5 w-5" />, url: "https://instagram.com", label: "Instagram" },
+    { icon: <Instagram className="h-5 w-5" />, url: "https://www.instagram.com/ganateju_3_/?__pwa=1#", label: "Instagram" },
   ];
 
   return (

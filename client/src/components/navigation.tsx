@@ -46,7 +46,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <div className="text-2xl font-bold text-lone-primary">
-            AC
+            GT
           </div>
 
           {/* Desktop Navigation */}

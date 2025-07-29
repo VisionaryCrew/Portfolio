@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from "react";
+import TejuPic from "/assets/teju.png";
+
 
 export default function AboutSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -11,7 +13,7 @@ export default function AboutSection() {
           setIsVisible(true);
         }
       },
-      { threshold: 0.3 }
+      { threshold: 0.3 },
     );
 
     if (sectionRef.current) {
@@ -41,26 +43,42 @@ export default function AboutSection() {
             </h2>
             <div className="prose prose-lg dark:prose-invert max-w-none">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                I'm a passionate full-stack developer who believes in the power of technology to transform ideas into reality. 
-                With a background in both technical leadership and creative problem-solving, I approach each project as an 
-                opportunity to push boundaries and create meaningful digital experiences. My journey spans from building 
-                scalable web applications to exploring the intersection of art and code through creative programming.
+                Hey, I’m Ganateju. I’m an engineer in the making: curious,
+                quiet, and always building something, even if it’s just in my
+                head. Right now, I’m in my first year of B.Tech ECE, but I’ve
+                always moved ahead of the timeline, chasing ideas that feel a
+                little too early, a little too different. I’m the kind of guy
+                who loves clean design, deep systems, and figuring out how
+                things work — whether it’s drones, AI, or even how people think.
+                I believe in original thought, silent grind, and doing one thing
+                so well it echoes. I’m still exploring, still learning — but
+                everything I do, I do with intensity. I’m not trying to be
+                everywhere. I’m trying to be REAL!!. </p>
+                
+               <p> --“What if tradition is just courage stuck in repeat?”
+                —Teju  
               </p>
             </div>
-            
+
             {/* Quick Stats */}
             <div className="grid grid-cols-3 gap-6 pt-8">
               <div className="text-center p-4 rounded-lg lone-card backdrop-blur-sm">
-                <div className="text-2xl font-bold text-lone-primary">5+</div>
-                <div className="text-sm text-muted-foreground">Years Experience</div>
+                <div className="text-2xl font-bold text-lone-primary">Newbee</div>
+                <div className="text-sm text-muted-foreground">
+                  Years Experience
+                </div>
               </div>
               <div className="text-center p-4 rounded-lg lone-card backdrop-blur-sm">
-                <div className="text-2xl font-bold text-lone-primary">50+</div>
-                <div className="text-sm text-muted-foreground">Projects Completed</div>
+                <div className="text-2xl font-bold text-lone-primary">3+</div>
+                <div className="text-sm text-muted-foreground">
+                  Projects Completed
+                </div>
               </div>
               <div className="text-center p-4 rounded-lg lone-card backdrop-blur-sm">
                 <div className="text-2xl font-bold text-lone-primary">15+</div>
-                <div className="text-sm text-muted-foreground">Technologies</div>
+                <div className="text-sm text-muted-foreground">
+                  Technologies
+                </div>
               </div>
             </div>
           </div>
@@ -76,8 +94,8 @@ export default function AboutSection() {
               {/* Professional photo placeholder with atmospheric frame */}
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-lone-midnight/40 to-lone-primary/20 p-1">
                 <img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800"
-                  alt="Alex Chen - Professional Developer Portrait"
+                  src={TejuPic}
+                  alt="Teju - Photo"
                   className="w-full h-full object-cover rounded-xl"
                 />
               </div>

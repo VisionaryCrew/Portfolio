@@ -42,7 +42,7 @@ export default function Home() {
               ))}
             </div>
             <div className="text-muted-foreground/60">
-              <p>&copy; 2024 Alex Chen. Crafted with passion and precision.</p>
+              <p>&copy; 2025 Gana Teju. Crafted with passion and precision.</p>
               <p className="text-sm mt-2">Built with React, Tailwind CSS, and a love for clean code.</p>
             </div>
           </div>

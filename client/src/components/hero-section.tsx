@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export default function HeroSection() {
   const [typedText, setTypedText] = useState("");
-  const fullText = "Chen";
+  const fullText = "";
 
   useEffect(() => {
     let i = 0;
@@ -33,7 +33,7 @@ export default function HeroSection() {
         <div className="text-center space-y-8 animate-lone-fadeInUp">
           <div className="space-y-4">
             <h1 className="text-6xl md:text-8xl font-bold text-foreground">
-              Alex{" "}
+              GanaTeju{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-lone-primary to-lone-amber">
                 {typedText}
                 <span className="animate-pulse">|</span>
@@ -46,8 +46,7 @@ export default function HeroSection() {
           
           <div className="max-w-2xl mx-auto">
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Crafting digital experiences that bridge the gap between innovative technology and human connection. 
-              I lead with vision, code with purpose, and create with soul.
+              An engineer by choice, a poet by design — crafting futures line by line.
             </p>
           </div>
 
